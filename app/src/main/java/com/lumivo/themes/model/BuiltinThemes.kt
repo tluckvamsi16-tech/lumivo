@@ -1,0 +1,111 @@
+package com.lumivo.themes.model
+
+/** The 9 themes that ship inside the app. All artwork is original and drawn in code. */
+object BuiltinThemes {
+
+    private fun c(hex: Long): Int = hex.toInt()
+
+    val all: List<ThemeSpec> = listOf(
+        ThemeSpec(
+            id = "sea_voyager",
+            name = "Sea Voyager",
+            tagline = "Anime-style ocean adventure at sunset",
+            isDark = true,
+            background = c(0xFF1A1030), surface = c(0xFFB8322A), accent = c(0xFFFFD27A),
+            text = c(0xFFFFF3E0), secondaryText = c(0xFFF3C9A8), label = c(0xFFFFFFFF),
+            iconShape = IconShape.SQUIRCLE, iconStyle = IconStyle.THEMED,
+            font = FontChoice.CONDENSED, clockStyle = ClockStyle.BOLD,
+            wallpaper = WallpaperSource.Builtin("sea_voyager"),
+        ),
+        ThemeSpec(
+            id = "shinobi_night",
+            name = "Shinobi Night",
+            tagline = "Moonlit rooftops and bamboo, ninja anime style",
+            isDark = true,
+            background = c(0xFF0B1026), surface = c(0xFF151A33), accent = c(0xFFE03A3A),
+            text = c(0xFFF4E9D0), secondaryText = c(0xFFB9B2C8), label = c(0xFFFFFFFF),
+            iconShape = IconShape.ROUNDED_SQUARE, iconStyle = IconStyle.OUTLINE,
+            font = FontChoice.CONDENSED, clockStyle = ClockStyle.STACKED,
+            wallpaper = WallpaperSource.Builtin("shinobi_night"),
+        ),
+        ThemeSpec(
+            id = "dark_minimal",
+            name = "Dark Minimal",
+            tagline = "Pure dark, crisp white, zero distraction",
+            isDark = true,
+            background = c(0xFF0D0D0D), surface = c(0xFF1A1A1A), accent = c(0xFFFFFFFF),
+            text = c(0xFFFFFFFF), secondaryText = c(0xFF9E9E9E), label = c(0xFFFFFFFF),
+            iconShape = IconShape.CIRCLE, iconStyle = IconStyle.OUTLINE,
+            font = FontChoice.THIN, clockStyle = ClockStyle.THIN,
+            wallpaper = WallpaperSource.Builtin("dark_minimal"),
+        ),
+        ThemeSpec(
+            id = "pure_minimal",
+            name = "Pure Minimal",
+            tagline = "Clean white with black accents",
+            isDark = false,
+            background = c(0xFFF5F5F2), surface = c(0xFFFFFFFF), accent = c(0xFF111111),
+            text = c(0xFF111111), secondaryText = c(0xFF6B6B6B), label = c(0xFF111111),
+            iconShape = IconShape.CIRCLE, iconStyle = IconStyle.THEMED,
+            font = FontChoice.THIN, clockStyle = ClockStyle.THIN,
+            wallpaper = WallpaperSource.Builtin("pure_minimal"),
+        ),
+        ThemeSpec(
+            id = "ocean_breeze",
+            name = "Ocean Breeze",
+            tagline = "Soft blue and teal waves",
+            isDark = false,
+            background = c(0xFF0B5E86), surface = c(0xFFE6F7FA), accent = c(0xFF0B7FA8),
+            text = c(0xFF0B3D5C), secondaryText = c(0xFF1F6A8A), label = c(0xFFFFFFFF),
+            iconShape = IconShape.SQUIRCLE, iconStyle = IconStyle.ORIGINAL,
+            font = FontChoice.MODERN, clockStyle = ClockStyle.CARD,
+            wallpaper = WallpaperSource.Builtin("ocean_breeze"),
+        ),
+        ThemeSpec(
+            id = "sakura",
+            name = "Sakura",
+            tagline = "Pastel pink and cherry blossoms",
+            isDark = false,
+            background = c(0xFFFFE4EC), surface = c(0xFFFFFFFF), accent = c(0xFFE86A8E),
+            text = c(0xFF5A2A3A), secondaryText = c(0xFF9A6A7A), label = c(0xFF5A2A3A),
+            iconShape = IconShape.CIRCLE, iconStyle = IconStyle.THEMED,
+            font = FontChoice.HANDWRITTEN, clockStyle = ClockStyle.BOLD,
+            wallpaper = WallpaperSource.Builtin("sakura"),
+        ),
+        ThemeSpec(
+            id = "forest_calm",
+            name = "Forest Calm",
+            tagline = "Misty mountains and deep greens",
+            isDark = false,
+            background = c(0xFF163024), surface = c(0xFF2F5D45), accent = c(0xFFDCE8DF),
+            text = c(0xFF1F3B2D), secondaryText = c(0xFF3F6050), label = c(0xFFFFFFFF),
+            iconShape = IconShape.SQUIRCLE, iconStyle = IconStyle.THEMED,
+            font = FontChoice.SERIF, clockStyle = ClockStyle.CARD,
+            wallpaper = WallpaperSource.Builtin("forest_calm"),
+        ),
+        ThemeSpec(
+            id = "amoled_gold",
+            name = "AMOLED Gold",
+            tagline = "Pure black with gold. Premium and battery friendly",
+            isDark = true,
+            background = c(0xFF000000), surface = c(0xFF0A0A0A), accent = c(0xFFD4AF37),
+            text = c(0xFFF7E7A1), secondaryText = c(0xFFB89B4A), label = c(0xFFF7E7A1),
+            iconShape = IconShape.TEARDROP, iconStyle = IconStyle.THEMED,
+            font = FontChoice.SERIF, clockStyle = ClockStyle.BOLD,
+            wallpaper = WallpaperSource.Builtin("amoled_gold"),
+        ),
+        ThemeSpec(
+            id = "cosmic_space",
+            name = "Cosmic Space",
+            tagline = "Stars, nebulas and a ringed planet",
+            isDark = true,
+            background = c(0xFF050816), surface = c(0xFF1B1150), accent = c(0xFFA5F3FC),
+            text = c(0xFFFFFFFF), secondaryText = c(0xFFB4B8E8), label = c(0xFFFFFFFF),
+            iconShape = IconShape.CIRCLE, iconStyle = IconStyle.THEMED,
+            font = FontChoice.MONO, clockStyle = ClockStyle.STACKED,
+            wallpaper = WallpaperSource.Builtin("cosmic_space"),
+        ),
+    )
+
+    val default: ThemeSpec get() = all.first { it.id == "dark_minimal" }
+}

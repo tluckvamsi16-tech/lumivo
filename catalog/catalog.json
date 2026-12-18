@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "northern_lights",
+      "name": "Northern Lights",
+      "tagline": "Green and violet aurora over dark mountains",
+      "isDark": true,
+      "background": "#040A1E",
+      "surface": "#0E2A3A",
+      "accent": "#5EF2B8",
+      "text": "#E8FFF6",
+      "secondaryText": "#9FD9C6",
+      "label": "#FFFFFF",
+      "iconShape": "SQUIRCLE",
+      "iconStyle": "THEMED",
+      "font": "THIN",
+      "clockStyle": "THIN",
+      "wallpaper": "wallpapers/northern_lights.jpg",
+      "preview": "wallpapers/northern_lights_preview.jpg"
+    },
+    {
+      "id": "desert_dunes",
+      "name": "Desert Dunes",
+      "tagline": "Warm sunset over rolling sand dunes",
+      "isDark": false,
+      "background": "#5A2A32",
+      "surface": "#FFF1E0",
+      "accent": "#C2553F",
+      "text": "#5A2A32",
+      "secondaryText": "#8A4A44",
+      "label": "#FFFFFF",
+      "iconShape": "TEARDROP",
+      "iconStyle": "THEMED",
+      "font": "SERIF",
+      "clockStyle": "BOLD",
+      "wallpaper": "wallpapers/desert_dunes.jpg",
+      "preview": "wallpapers/desert_dunes_preview.jpg"
+    }
+  ]
+}

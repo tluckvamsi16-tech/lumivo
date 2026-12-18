@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Change this to rename the app on the phone. -->
+    <string name="app_name">Lumivo</string>
+    <string name="launcher_name">Lumivo Home</string>
+</resources>
